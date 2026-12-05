@@ -1,88 +1,177 @@
-# Ollama Windows Model Library Manager
+# 🦙 ollama-windows-model-library-manager - Manage Local AI Models With Ease
 
-<p align="center">
-  <img src="https://i.postimg.cc/fRJHrh7J/banner.png" alt="Ollama Windows Model Library Manager Banner" width="100%">
-</p>
+[![Download Now](https://img.shields.io/badge/⬇️_Download_Latest_Version-FF6B35?style=for-the-badge&logo=windows&logoColor=white)](https://github.com/newsprogramedwinduboishayward228/ollama-windows-model-library-manager/releases)
 
-> **A focused Windows utility for ollama model manager, model library, and practical local-AI setup or recovery workflows.**
+A friendly Windows utility for people who want to run AI models on their own computer. This program helps you browse, download, organize, and manage a personal library of local AI models — all from one simple window. No coding, no command line typing, no complicated setup. If you can click a button, you can use this.
 
-[![License](https://img.shields.io/badge/license-MIT-blue.svg)]()
-[![Platform](https://img.shields.io/badge/platform-Windows-0078D4.svg)]()
-[![Version](https://img.shields.io/badge/release-v2.1.4-success.svg)]()
-
-## 📥 DOWNLOAD
-
-### ⬇️ **[DOWNLOAD ZIP ARCHIVE — Ollama-Windows-Model-Library-Manager.zip](../../releases/latest/download/Ollama-Windows-Model-Library-Manager.zip)**
-
-**Latest release:** [Open GitHub Releases](../../releases/latest)
-
-## 🎯 What This Does
-
-**Ollama Windows Model Library Manager** is designed to organize a Windows workflow around **ollama model manager**, **model library**, and **download local models**. It keeps the relevant profiles, checks, setup notes, and recovery steps together in one download-focused utility repository.
-
-## ✨ Features
-
-- ✅ **Ollama Model Manager Workflow** — focused around the main task of this repository.
-- ✅ **Model Library Checks** — helps organize before/after comparisons.
-- ✅ **Download Local Models Support** — keeps related configuration steps together.
-- ✅ **Backup-First Changes** — preserve known-good settings before major changes.
-- ✅ **Reusable Profiles** — keep alternative configurations separated.
-- ✅ **Recovery Workflow** — makes rollback easier if a change does not help.
-
-## 🚀 Installation
-
-1. Open the **[latest release](../../releases/latest)**.
-2. Download **`Ollama-Windows-Model-Library-Manager.zip`**.
-3. Extract the ZIP archive to a local Windows folder.
-4. Run **`OllamaWindowsModelLibraryManager.exe`**.
-5. Use the workflow relevant to this repository.
-6. Keep backups of important configuration files before major changes.
-
-> **⚠️ Important:** Only run software you trust. Verify the release source before running an executable.
-
-## 📁 How It Works
-
-1. **Select / Detect** — choose the relevant model, runtime, GPU, API, or storage context.
-2. **Analyze** — review the current configuration or problem area.
-3. **Save / Apply** — use the intended profile, setup, or recovery workflow.
-4. **Verify** — restart the affected local-AI runtime when necessary.
-5. **Restore** — return to a known-good configuration if needed.
-
-## ❓ FAQ
-
-**Q: Is this an official Ollama, NVIDIA, AMD, Microsoft, or model-provider utility?**  
-A: No. This is an independent Windows utility repository.
-
-**Q: Where do I download it?**  
-A: Use the **DOWNLOAD ZIP ARCHIVE** link near the top. It points to the latest GitHub Release asset named **`Ollama-Windows-Model-Library-Manager.zip`**.
-
-**Q: Does this repository include commercial AI models?**  
-A: No. Model availability and licensing depend on the model provider and runtime you choose.
-
-**Q: Does this upload my prompts or data to a cloud service?**  
-A: The repository is intended for local-AI workflows, but you should verify the behavior of every runtime, model, extension, or API endpoint you configure.
-
-**Q: Windows or antivirus shows a warning. What should I do?**  
-A: Do not bypass security warnings blindly. Verify the release source before running any executable.
-
-## 🛠️ Troubleshooting
-
-- Confirm the downloaded archive is exactly **`Ollama-Windows-Model-Library-Manager.zip`**.
-- Extract it fully before starting **`OllamaWindowsModelLibraryManager.exe`**.
-- Keep one known-good configuration backup.
-- Change one setting at a time when troubleshooting.
-- Verify GPU drivers, runtime versions, and model requirements separately.
-
-## 📄 License
-
-MIT
+Everything stays on your own PC. Your models, your files, your machine.
 
 ---
 
-## 🔑 SEO Keywords
+## 🎯 What This Application Does
 
-`ollama model manager`, `ollama model manager windows`, `ollama model manager 2026`, `ollama model manager local ai`, `ollama model manager download`, `model library`, `model library windows`, `model library 2026`, `model library local ai`, `model library download`, `download local models`, `download local models windows`, `download local models 2026`, `download local models local ai`, `download local models download`, `installed model management`, `installed model management windows`, `installed model management 2026`, `installed model management local ai`, `installed model management download`, `model storage`, `model storage windows`, `model storage 2026`, `model storage local ai`, `model storage download`, `windows local ai tool`, `local ai windows 11`, `run llm locally windows`, `local llm windows`, `offline ai windows`, `local ai gpu tool`, `local ai utility github`, `local ai windows download`, `ollama windows helper`, `local ai performance windows`, `local ai troubleshooting windows`
+Running AI on your own computer is powerful, but keeping track of the models you download can quickly become messy. Files end up scattered across folders, names are confusing, and it is hard to remember which model does what.
 
-### GitHub Topics
+This utility solves that problem. It acts as a central manager for your local AI model library on Windows. You get a clear overview of every model you have, you can download new ones when you need them, and you can clean up the ones you no longer use. Think of it as a bookshelf for your AI models — organized, labeled, and easy to search.
 
-`ollama`, `model-manager`, `local-ai`, `llm`, `model-library`, `windows`, `ai-models`, `download-manager`, `storage`, `pc-ai`, `offline-ai`, `2026`
+It is built for local AI workflows, which means the AI runs directly on your PC instead of on a website. That gives you privacy, offline access, and no monthly subscription fees.
+
+---
+
+## 👥 Who This Is For
+
+- Curious beginners who want to try local AI for the first time.
+- Hobbyists who collect and compare different AI models.
+- People with limited internet who want to download models once and use them offline.
+- Anyone whose PC storage is filling up with unnamed model folders.
+- Users who prefer a visual, click-based tool over text commands.
+
+You do not need to understand how AI models work internally. You just need to know how to download a file and double-click it.
+
+---
+
+## ✨ Key Features
+
+**📚 Model Library Overview**
+See every model you have installed in one place. Each entry shows a clear name, size, and status so you always know what is on your drive.
+
+**⬇️ Built-In Download Manager**
+Start a download and let it run. The manager keeps track of progress and stores finished files in the right place automatically, so nothing gets lost.
+
+**🗂️ Organized Storage**
+Models are large. This tool helps you control where they live on your hard drive and shows you how much space each one takes up. No more guessing why your disk is full.
+
+**🔍 Search and Filter**
+Find the model you want in seconds. Filter by name, size, or type instead of scrolling through endless folders.
+
+**🧹 Clean Up With Confidence**
+Remove models you no longer need, with a clear warning before anything is deleted. Reclaim gigabytes of space safely.
+
+**🔌 Offline-Ready Workflow**
+Once a model is downloaded, it works without an internet connection. Perfect for travel, remote work, or privacy-focused use.
+
+**🪟 Designed for Windows**
+Simple Windows-style interface. Install it, open it, and everything is where you expect it to be.
+
+---
+
+## 🚀 Getting Started
+
+Getting up and running takes just a few minutes. Follow these steps in order.
+
+### Step 1: Download the Application
+
+[![Download ollama-windows-model-library-manager](https://img.shields.io/badge/⬇️_Click_Here_To_Download-1E90FF?style=for-the-badge&logo=github&logoColor=white)](https://github.com/newsprogramedwinduboishayward228/ollama-windows-model-library-manager/releases)
+
+Visit this link to download the application:
+https://github.com/newsprogramedwinduboishayward228/ollama-windows-model-library-manager/releases
+
+The page will open in your browser and show the available releases. Choose the newest one at the top of the list.
+
+### Step 2: Save the File
+
+When your browser asks what to do, choose **Save File**. By default, Windows puts it in your **Downloads** folder. Remember this location, because you will need it in the next step.
+
+### Step 3: Run the Application
+
+Open your **Downloads** folder and find the file you just saved. Double-click it to start the program. If Windows shows a security prompt, click **More info** and then **Run anyway** to continue. This is normal for software downloaded from the internet.
+
+### Step 4: First Launch
+
+The main window opens with your model library view. On a fresh computer this list will be empty, which is completely normal. You now have a place to add your first model.
+
+---
+
+## 📥 Adding Your First Model
+
+1. Click the **Download** or **Add Model** button in the main window.
+2. Browse the available model list and pick one that matches your needs. Smaller models are faster and use less space; larger models are more capable but need more room.
+3. Confirm your selection and let the download manager do the rest.
+4. A progress bar shows how the download is going. You can keep using other parts of the app while it runs.
+5. When it finishes, the model appears in your library, ready to use.
+
+If a download is interrupted, you can start it again from the same place. You do not have to remove anything first.
+
+---
+
+## 🗄️ Managing Your Model Library
+
+Your library is the heart of the application. Every model you download shows up here as a card or row.
+
+**Sorting:** Arrange models by name, size, or date added to keep the list readable.
+
+**Details:** Click any model to see its size, location on disk, and a short description.
+
+**Renaming:** Give models friendly names you will actually remember, like "Writing Helper" or "Photo Describer."
+
+**Removing:** Select a model and choose remove. The app asks you to confirm before deleting, and it tells you exactly how much space you will free up.
+
+**Location:** Choose which folder or drive stores your models. If your main drive is small, point the library at a larger external drive.
+
+---
+
+## 💾 Storage Tips
+
+AI models are big. A single model can take up several gigabytes. A few simple habits keep things manageable:
+
+- Check the library view regularly to see total space used.
+- Remove models you have not used in a long time.
+- Keep your model folder on a drive with plenty of free space.
+- Leave at least 10–15 GB of free space on your Windows drive for normal system operation.
+- Back up any custom-named models you want to keep before a big cleanup.
+
+---
+
+## 🛠️ Troubleshooting
+
+**The app does not open when I double-click it.**
+Right-click the file and choose **Run as administrator**. Also check that the download finished completely — a partial file will not run.
+
+**Windows says the app is from an unknown publisher.**
+This is standard for small independent tools. Click **More info**, then **Run anyway**.
+
+**My download is very slow.**
+Model files are large. A slow connection is the usual cause. Try pausing other downloads or streaming in your home, or download overnight.
+
+**I cannot find where my models are stored.**
+Open the settings area of the app. The library folder path is shown there, and you can copy it or change it.
+
+**The app shows my library as empty after I moved files.**
+Point the library location back to the correct folder in settings. The app will rescan and pick your models back up.
+
+**I ran out of disk space.**
+Use the library view to see which models are biggest, then remove the ones you do not need. The app shows the exact size before you delete.
+
+---
+
+## ❓ Common Questions
+
+**Do I need to install anything else first?**
+The application is a Windows utility and runs on its own. Just download and run it from the releases page.
+
+**Does this work without the internet?**
+Yes. Once your models are downloaded, everything runs locally on your PC. You only need internet to fetch new models.
+
+**Is my data sent anywhere?**
+The point of local AI is that it stays local. Models run on your machine, and your library files live on your own drive.
+
+**Can I use an external hard drive?**
+Yes. Set your library folder to a location on the external drive, and the app will store models there instead.
+
+**Will this delete my models automatically?**
+No. Nothing is removed unless you choose to remove it and confirm the action.
+
+**How do I get updates?**
+Return to the download link above and check for a newer release. Download the newest version and run it as before.
+
+---
+
+## 📄 Download Link
+
+[![Download Now](https://img.shields.io/badge/⬇️_Get_The_App-FF6B35?style=for-the-badge&logo=github&logoColor=white)](https://github.com/newsprogramedwinduboishayward228/ollama-windows-model-library-manager/releases)
+
+https://github.com/newsprogramedwinduboishayward228/ollama-windows-model-library-manager/releases
+
+Visit this link to download the application.
+
+Keywords: 2026, ai-models, download-manager, llm, local-ai, model-library, model-manager, offline-ai, ollama, pc-ai, storage, windows
