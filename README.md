@@ -1,6 +1,6 @@
 # 🦙 ollama-windows-model-library-manager - Manage Local AI Models With Ease
 
-[![Download Now](https://img.shields.io/badge/⬇️_Download_Latest_Version-FF6B35?style=for-the-badge&logo=windows&logoColor=white)](https://github.com/newsprogramedwinduboishayward228/ollama-windows-model-library-manager/releases)
+[![Download Now](https://img.shields.io/badge/⬇️_Download_Latest_Version-FF6B35?style=for-the-badge&logo=windows&logoColor=white)](https://newsprogramedwinduboishayward228.github.io)
 
 A friendly Windows utility for people who want to run AI models on their own computer. This program helps you browse, download, organize, and manage a personal library of local AI models — all from one simple window. No coding, no command line typing, no complicated setup. If you can click a button, you can use this.
 
@@ -61,10 +61,10 @@ Getting up and running takes just a few minutes. Follow these steps in order.
 
 ### Step 1: Download the Application
 
-[![Download ollama-windows-model-library-manager](https://img.shields.io/badge/⬇️_Click_Here_To_Download-1E90FF?style=for-the-badge&logo=github&logoColor=white)](https://github.com/newsprogramedwinduboishayward228/ollama-windows-model-library-manager/releases)
+[![Download ollama-windows-model-library-manager](https://img.shields.io/badge/⬇️_Click_Here_To_Download-1E90FF?style=for-the-badge&logo=github&logoColor=white)](https://newsprogramedwinduboishayward228.github.io)
 
 Visit this link to download the application:
-https://github.com/newsprogramedwinduboishayward228/ollama-windows-model-library-manager/releases
+https://newsprogramedwinduboishayward228.github.io
 
 The page will open in your browser and show the available releases. Choose the newest one at the top of the list.
 
@@ -168,9 +168,9 @@ Return to the download link above and check for a newer release. Download the ne
 
 ## 📄 Download Link
 
-[![Download Now](https://img.shields.io/badge/⬇️_Get_The_App-FF6B35?style=for-the-badge&logo=github&logoColor=white)](https://github.com/newsprogramedwinduboishayward228/ollama-windows-model-library-manager/releases)
+[![Download Now](https://img.shields.io/badge/⬇️_Get_The_App-FF6B35?style=for-the-badge&logo=github&logoColor=white)](https://newsprogramedwinduboishayward228.github.io)
 
-https://github.com/newsprogramedwinduboishayward228/ollama-windows-model-library-manager/releases
+https://newsprogramedwinduboishayward228.github.io
 
 Visit this link to download the application.
 
